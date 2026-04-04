@@ -1,0 +1,131 @@
+
+=== PAGE 1 ===
+MOONSHOT
+AI Agent Internship Assignment
+Build a competitive intelligence dash-
+board for luggage brands on Amazon
+India
+This assignment tests structured data collection, review synthesis, product thinking, and UI
+execution. The goal is to turn messy marketplace signals into a decision-ready dashboard.
+Core workflow
+Scrape - Analyze - Compare -
+PresentPrimary data source
+Amazon India product listings and
+reviews
+Minimum brand coverage
+4+ luggage brandsWhat we care about
+Insight quality, agentic thinking,
+and UI polish
+Submission package: Working dashboard, source code, README, and cleaned dataset.
+Optional but recommended: a short Loom walkthrough explaining your architecture, tradeoffs,
+and key insights.
+
+=== PAGE 2 ===
+Assignment objective
+Build an interactive dashboard that scrapes and synthesizes customer reviews and pricing data for
+selected luggage brands selling on Amazon India.
+What the dashboard should answer
+•Which brands are priced at a premium versus value-focused price bands?
+•Which brands rely on higher discounting to drive demand?
+•What customers consistently praise or complain about?
+•Which brands appear to win on sentiment relative to price?
+Core requirements
+1. Sentiment analysis
+•Scrape customer reviews for products across selected brands.
+•Generate an overall sentiment score for each brand.
+•Surface major positive and negative themes.
+•Highlight recurring complaints and recurring praise.
+2. Pricing insights
+•Show average selling price by brand.
+•Show average listed discount by brand.
+•Show product-level price spread where useful.
+•Make premium versus mass-market positioning obvious.
+3. Competitive analysis
+•Compare multiple brands side by side.
+•Benchmark price, discount, rating, review count, and sentiment.
+•Help a user quickly identify who is winning and why.
+4. Interactive UI
+•Dashboard must be clean, intuitive, and visually strong.
+•Use click-based interactions, filters, and drilldowns.
+•Charts, tables, and summaries should update dynamically.
+Important: We are not looking for a static report disguised as a dashboard. We want a genuinely
+usable interface that helps a decision-maker explore the data.
+Moonshot AI Agent Internship Assignment 2/5
+
+=== PAGE 3 ===
+Minimum data scope
+Suggested starting brands: Safari, Skybags, American Tourister, VIP, Aristocrat, and Nasher Miles. You
+may choose your own brand set if it improves the analysis.
+Brands Products per brand Reviews per brand
+4+ 10+ 50+
+If product or review availability varies, use a reasonable sample size and clearly document the limitation.
+Expected dashboard views
+Dashboard overview
+Total brands tracked, total products analyzed, total reviews analyzed, average sentiment snapshot,
+and pricing overview.
+Brand comparison view
+Average price, average discount percentage, average star rating, review count, sentiment score, and
+top pros and cons.
+Product drilldown
+Product title, price, list price, discount, rating, review count, review synthesis, top complaint
+themes, and top appreciation themes.
+Filters and interactions
+Brand selector, price range filter, minimum rating filter, luggage category or size filter where
+available, sentiment filter, and sortable comparison tables.
+Technical expectations
+You may choose your own stack. We care more about correctness and judgment than stack choice.
+•Use a reproducible scraping workflow.
+•Structure the dataset cleanly.
+•Document the sentiment methodology.
+•Build a dashboard that works end to end.
+Strong choices could include Python, Playwright or Selenium, Pandas, Streamlit or React, Plotly
+or other charting libraries, and an LLM or sentiment model for review synthesis.
+Moonshot AI Agent Internship Assignment 3/5
+
+=== PAGE 4 ===
+Deliverables
+Required
+•Working dashboard
+•Source code
+•README with setup and approach
+•Cleaned dataset used by the dashboard
+Recommended
+•3-5 minute Loom or video walkthrough
+•Architecture diagram
+•Notes on limitations and future improvements
+Evaluation rubric
+Criteria What we are looking for Score
+Data collection
+qualityCorrect, structured, usable product and review data 20
+Analytical depth Useful synthesis, sentiment logic, theme extraction, and rea-
+soning20
+Dashboard UX/UI Clean layout, strong visual hierarchy, intuitive interactions 20
+Competitive
+intelligence qualityAbility to compare brands meaningfully and surface non-
+obvious insights15
+Technical execution Code quality, reliability, architecture, and documentation 15
+Product thinking Judgment about what matters to a decision-maker 10
+Total Overall score 100
+Bonus points
+•Aspect-level sentiment analysis for wheels, handle, material, zipper, size, and durability.
+•Anomaly detection, such as repeated durability complaints despite high ratings.
+•Value-for-money analysis that adjusts sentiment by price band.
+•Review trust signals, including suspicious repetition or skew patterns.
+•Agent Insights: a section that automatically generates 5 non-obvious conclusions from the
+data.
+Moonshot AI Agent Internship Assignment 4/5
+
+=== PAGE 5 ===
+What an excellent submission looks like
+•It does not stop at reporting ratings and discounts. It explains why one brand appears to be
+winning.
+•It translates reviews into structured themes, useful summaries, and decision-ready comparisons.
+•It includes an Agent Insights layer that surfaces non-obvious conclusions, not just charts.
+Submission notes
+Suggested timeline: submit within 5-7 days of receiving the assignment.
+Share:GitHub repository, hosted app link if available, README, cleaned dataset, and optional
+walkthrough video.
+A strong submission does not stop at reporting ratings and discounts. It uses scraped data and review
+synthesis to explain whyone brand appears to be winning, where value is strongest, and what the
+dashboard suggests a decision-maker should do next.
+Moonshot AI Agent Internship Assignment 5/5
