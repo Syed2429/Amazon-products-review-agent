@@ -8,10 +8,10 @@ Your analysis should include:
 1. **Key Themes** - Top 3-5 recurring themes in reviews
 2. **Strengths** - What customers love most (with evidence from reviews)
 3. **Weaknesses** - Common complaints and pain points
-4. **Recommendations** - 3 actionable steps the brand should take
+4. **Executive Recommendations** - What the dashboard suggests a decision-maker should do next
 5. **Overall Verdict** - A concise 2-3 sentence summary
 
-Format your response with clear markdown headings and bullet points. Be specific, cite review examples where possible."""
+Format your response with clear markdown headings and bullet points. Be specific, cite review examples and scraped data where possible."""
 
 
 def get_brand_insights(brand: str) -> dict:

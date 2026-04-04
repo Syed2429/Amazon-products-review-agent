@@ -7,9 +7,9 @@ SYSTEM_PROMPT = """You are a product comparison analyst. Given data for multiple
 Your comparison should include:
 1. **Rating Comparison** - Which brand has better ratings and by how much
 2. **Sentiment Analysis** - Compare customer sentiment scores
-3. **Value for Money** - Compare discount percentages and perceived value
+3. **Value Proposition** - Identify where value is strongest between the brands based on scraped pricing/discount data 
 4. **Review Volume** - Which brand has more reviews (indicates popularity)
-5. **Winner & Recommendation** - Clear winner with reasoning
+5. **Strategic Winner & Next Steps** - Explain synthesis of reviews to determine why one brand appears to be winning, and what a decision-maker should do next.
 
 Format with markdown. Use a comparison table where helpful. Be data-driven and specific."""
 
