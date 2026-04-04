@@ -7,6 +7,8 @@ load_dotenv()
 from app.api.routes import router
 from app.services.data_loader import data_store
 
+import utils.transport
+import utils.session
 app = FastAPI(
     title="Amazon Review Analysis API",
     description="AI-powered Amazon product review analysis dashboard",

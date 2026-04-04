@@ -1,22 +1,22 @@
-# Amazon Review Analysis Dashboard 🚀
+# Amazon Review Analysis Dashboard 
 
 AI-powered Amazon product review analysis dashboard for electronics and cable products. Features sentiment analysis, brand comparison, and anomaly detection. Built with **FastAPI** + **React** + **Groq AI**.
 
-### 🌍 Live Deployment
+### Live Deployment
 * **Frontend (Vercel)**: [https://amazon-products-review-agent.vercel.app](https://amazon-products-review-agent.vercel.app)
 * **Backend (Render API)**: [https://amazon-products-review-agent.onrender.com/docs](https://amazon-products-review-agent.onrender.com/docs)
 
-## 📊 Features
+##  Features
 
 - **Dashboard Analytics** — Real-time stats across 1,166 electronics/cable reviews and 420 brands
 - **Interactive Charts** — Sentiment distribution, rating distribution, brand rankings, scatter plots
 - **Sortable Brand Table & Filters** — Filter by Minimum Rating, Minimum Reviews, and explore brands with `Avg Price` and sentiment visualization
 - **Product Drilldown** — View specific product details (price, rating, reviews) for each brand
 - **4 AI Agents** powered by Groq (LLaMA 3.3 70B):
-  - 🔍 **Insight Agent** — Deep analysis of brand strengths/weaknesses
-  - 📋 **Summary Agent** — Concise review summaries
-  - ⚖️ **Comparison Agent** — Head-to-head brand comparison
-  - ⚠️ **Anomaly Agent** — Rating-sentiment mismatch detection
+  - **Insight Agent** — Deep analysis of brand strengths/weaknesses
+  - **Summary Agent** — Concise review summaries
+  - **Comparison Agent** — Head-to-head brand comparison
+  - **Anomaly Agent** — Rating-sentiment mismatch detection
 
 ## 🛠️ Tech Stack
 
@@ -27,7 +27,7 @@ AI-powered Amazon product review analysis dashboard for electronics and cable pr
 | AI/LLM | Groq (LLaMA 3.3 70B Versatile) |
 | Design | Glassmorphism, Dark Mode |
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 project-root/
@@ -56,7 +56,7 @@ project-root/
 └── README.md
 ```
 
-## ⚙️ Workflow & Architecture
+## Workflow & Architecture
 
 The application is built on a multi-tier architecture to ensure clean separation of concerns and high-performance data delivery:
 
@@ -72,7 +72,7 @@ The application is built on a multi-tier architecture to ensure clean separation
 4. **Presentation Layer (React + Vite)**: 
    - The frontend consumes the REST API. Contains a robust responsive UI using **Recharts** for visualizations, dynamic state-based tables for brand mapping, and a Markdown-aware Insight Panel that securely renders the Groq outputs.
 
-## 🚀 Detailed Setup Instructions
+## Detailed Setup Instructions
 
 Follow these steps to get the completely integrated Dashboard running on your local machine.
 
@@ -128,7 +128,7 @@ npm run dev
 
 Navigate your browser to [http://localhost:5173](http://localhost:5173).
 
-## 📡 API Endpoints
+## API Endpoints
 
 | Endpoint | Method | Description |
 |----------|--------|-------------|
