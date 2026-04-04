@@ -2,6 +2,10 @@
 
 AI-powered Amazon product review analysis dashboard for electronics and cable products. Features sentiment analysis, brand comparison, and anomaly detection. Built with **FastAPI** + **React** + **Groq AI**.
 
+### 🌍 Live Deployment
+* **Frontend (Vercel)**: [https://amazon-products-review-agent.vercel.app](https://amazon-products-review-agent.vercel.app)
+* **Backend (Render API)**: [https://amazon-products-review-agent.onrender.com/docs](https://amazon-products-review-agent.onrender.com/docs)
+
 ## 📊 Features
 
 - **Dashboard Analytics** — Real-time stats across 1,166 electronics/cable reviews and 420 brands
